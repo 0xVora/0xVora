@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="0xVora winter snowfall animation">
+  <defs>
+    <clipPath id="card-clip">
+      <rect width="880" height="300" rx="14" ry="14"/>
+    </clipPath>
+
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050812"/>
+      <stop offset="45%" stop-color="#0b1326"/>
+      <stop offset="82%" stop-color="#132038"/>
+      <stop offset="100%" stop-color="#1b2c49"/>
+    </linearGradient>
+
+    <radialGradient id="celestial-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9ec5ff" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#9ec5ff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#9ec5ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="snow-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#263b5e"/>
+      <stop offset="100%" stop-color="#192945"/>
+    </linearGradient>
+
+    <linearGradient id="horizon-mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ec5ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#9ec5ff" stop-opacity="0.09"/>
+    </linearGradient>
+
+    <filter id="soft-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="0.95"/>
+    </filter>
+
+    <path id="crystal" d="M 0 0 L 5.20 0.00 M 3.10 0.00 L 4.40 -1.09 M 3.10 0.00 L 4.40 1.09 M 0 0 L 2.60 4.50 M 1.55 2.68 L 3.15 3.27 M 1.55 2.68 L 1.25 4.36 M 0 0 L -2.60 4.50 M -1.55 2.68 L -1.25 4.36 M -1.55 2.68 L -3.15 3.27 M 0 0 L -5.20 0.00 M -3.10 0.00 L -4.40 1.09 M -3.10 0.00 L -4.40 -1.09 M 0 0 L -2.60 -4.50 M -1.55 -2.68 L -3.15 -3.27 M -1.55 -2.68 L -1.25 -4.36 M 0 0 L 2.60 -4.50 M 1.55 -2.68 L 1.25 -4.36 M 1.55 -2.68 L 3.15 -3.27" fill="none" stroke="currentColor" stroke-width="0.9" stroke-linecap="round"/>
+    <mask id="crescent-mask">
+      <rect width="880" height="300" fill="white"/>
+      <circle cx="753" cy="62" r="14.8" fill="black"/>
+    </mask>
+  </defs>
+
+  <style>
+    @keyframes fall {
+      0% { transform: translateY(-18px); }
+      100% { transform: translateY(318px); }
+    }
+    @keyframes sway-s {
+      0% { transform: translateX(-8px); }
+      100% { transform: translateX(8px); }
+    }
+    @keyframes sway-sr {
+      0% { transform: translateX(8px); }
+      100% { transform: translateX(-8px); }
+    }
+    @keyframes sway-m {
+      0% { transform: translateX(-16px); }
+      100% { transform: translateX(16px); }
+    }
+    @keyframes sway-mr {
+      0% { transform: translateX(16px); }
+      100% { transform: translateX(-16px); }
+    }
+    @keyframes sway-l {
+      0% { transform: translateX(-24px); }
+      100% { transform: translateX(24px); }
+    }
+    @keyframes sway-lr {
+      0% { transform: translateX(24px); }
+      100% { transform: translateX(-24px); }
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.18; }
+      50% { opacity: 0.92; }
+    }
+
+    .fall { animation: fall linear infinite; }
+    .sway-s { animation: sway-s ease-in-out infinite alternate; }
+    .sway-sr { animation: sway-sr ease-in-out infinite alternate; }
+    .sway-m { animation: sway-m ease-in-out infinite alternate; }
+    .sway-mr { animation: sway-mr ease-in-out infinite alternate; }
+    .sway-l { animation: sway-l ease-in-out infinite alternate; }
+    .sway-lr { animation: sway-lr ease-in-out infinite alternate; }
+    .spin { animation: spin linear infinite; }
+    .star { animation: twinkle ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .fall, .sway-s, .sway-sr, .sway-m, .sway-mr, .sway-l, .sway-lr, .spin, .star {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Sky -->
+    <rect width="880" height="300" fill="url(#sky)"/>
+    <rect y="140" width="880" height="120" fill="url(#horizon-mist)"/>
+    
+    <!-- Moon & Soft Halo -->
+    <circle cx="745" cy="68" r="80" fill="url(#celestial-glow)"/>
+    <circle cx="745" cy="68" r="17" fill="#eef5ff" opacity="0.95" mask="url(#crescent-mask)"/>
+
+    <!-- Stars -->
+    <g>
+      <circle cx="418.6" cy="18.5" r="1.09" fill="#e6f0ff" class="star" style="opacity:0.67;animation-duration:3.09s;animation-delay:-0.90s"/><circle cx="551.6" cy="55.5" r="0.88" fill="#e6f0ff" class="star" style="opacity:0.62;animation-duration:3.69s;animation-delay:-2.91s"/><circle cx="824.5" cy="134.3" r="0.87" fill="#e6f0ff" class="star" style="opacity:0.60;animation-duration:4.13s;animation-delay:-1.53s"/><circle cx="81.3" cy="116.4" r="1.12" fill="#e6f0ff" class="star" style="opacity:0.65;animation-duration:5.65s;animation-delay:-1.99s"/><circle cx="354.1" cy="88.1" r="0.76" fill="#e6f0ff" class="star" style="opacity:0.58;animation-duration:4.30s;animation-delay:-0.12s"/><circle cx="171.0" cy="33.1" r="1.30" fill="#e6f0ff" class="star" style="opacity:0.74;animation-duration:4.03s;animation-delay:-3.58s"/><circle cx="541.7" cy="61.7" r="1.03" fill="#e6f0ff" class="star" style="opacity:0.57;animation-duration:6.37s;animation-delay:-4.98s"/><circle cx="721.3" cy="114.0" r="0.55" fill="#e6f0ff" class="star" style="opacity:0.37;animation-duration:3.29s;animation-delay:-2.12s"/><circle cx="187.7" cy="137.5" r="0.62" fill="#e6f0ff" class="star" style="opacity:0.65;animation-duration:5.11s;animation-delay:-1.43s"/><circle cx="711.8" cy="30.4" r="1.08" fill="#e6f0ff" class="star" style="opacity:0.63;animation-duration:4.85s;animation-delay:-1.93s"/><circle cx="636.7" cy="28.6" r="0.78" fill="#e6f0ff" class="star" style="opacity:0.48;animation-duration:3.44s;animation-delay:-2.70s"/><circle cx="508.6" cy="114.1" r="0.68" fill="#e6f0ff" class="star" style="opacity:0.66;animation-duration:6.37s;animation-delay:-1.35s"/><circle cx="788.2" cy="68.3" r="0.57" fill="#e6f0ff" class="star" style="opacity:0.75;animation-duration:3.35s;animation-delay:-1.20s"/><circle cx="484.3" cy="74.7" r="0.77" fill="#e6f0ff" class="star" style="opacity:0.80;animation-duration:3.17s;animation-delay:-1.26s"/><circle cx="531.2" cy="121.5" r="1.04" fill="#e6f0ff" class="star" style="opacity:0.42;animation-duration:6.23s;animation-delay:-3.23s"/><circle cx="352.1" cy="34.2" r="0.91" fill="#e6f0ff" class="star" style="opacity:0.79;animation-duration:3.13s;animation-delay:-0.32s"/><circle cx="694.9" cy="131.1" r="0.58" fill="#e6f0ff" class="star" style="opacity:0.58;animation-duration:5.06s;animation-delay:-4.17s"/><circle cx="835.9" cy="15.9" r="0.60" fill="#e6f0ff" class="star" style="opacity:0.67;animation-duration:5.71s;animation-delay:-1.04s"/><circle cx="452.6" cy="88.9" r="0.60" fill="#e6f0ff" class="star" style="opacity:0.48;animation-duration:6.17s;animation-delay:-1.62s"/><circle cx="42.7" cy="63.7" r="0.97" fill="#e6f0ff" class="star" style="opacity:0.83;animation-duration:4.75s;animation-delay:-0.08s"/><circle cx="834.2" cy="123.5" r="1.07" fill="#e6f0ff" class="star" style="opacity:0.48;animation-duration:3.07s;animation-delay:-2.33s"/><circle cx="316.2" cy="69.5" r="0.68" fill="#e6f0ff" class="star" style="opacity:0.59;animation-duration:3.97s;animation-delay:-3.24s"/><circle cx="444.7" cy="40.6" r="1.03" fill="#e6f0ff" class="star" style="opacity:0.36;animation-duration:2.80s;animation-delay:-1.50s"/><circle cx="548.4" cy="111.5" r="1.07" fill="#e6f0ff" class="star" style="opacity:0.56;animation-duration:5.99s;animation-delay:-3.29s"/><circle cx="640.8" cy="48.8" r="0.70" fill="#e6f0ff" class="star" style="opacity:0.63;animation-duration:3.88s;animation-delay:-3.77s"/><circle cx="810.0" cy="56.3" r="0.86" fill="#e6f0ff" class="star" style="opacity:0.62;animation-duration:4.47s;animation-delay:-0.86s"/><circle cx="774.5" cy="99.6" r="1.04" fill="#e6f0ff" class="star" style="opacity:0.43;animation-duration:5.97s;animation-delay:-5.20s"/><circle cx="737.5" cy="145.9" r="0.90" fill="#e6f0ff" class="star" style="opacity:0.51;animation-duration:5.88s;animation-delay:-4.74s"/><circle cx="812.7" cy="109.0" r="1.23" fill="#e6f0ff" class="star" style="opacity:0.58;animation-duration:3.60s;animation-delay:-1.21s"/><circle cx="159.8" cy="36.7" r="0.62" fill="#e6f0ff" class="star" style="opacity:0.85;animation-duration:4.37s;animation-delay:-0.18s"/><circle cx="19.3" cy="81.7" r="1.23" fill="#e6f0ff" class="star" style="opacity:0.41;animation-duration:5.21s;animation-delay:-4.93s"/><circle cx="71.9" cy="117.3" r="1.07" fill="#e6f0ff" class="star" style="opacity:0.68;animation-duration:4.32s;animation-delay:-0.68s"/><circle cx="551.9" cy="133.8" r="1.27" fill="#e6f0ff" class="star" style="opacity:0.69;animation-duration:3.35s;animation-delay:-1.85s"/><circle cx="632.1" cy="15.3" r="1.34" fill="#e6f0ff" class="star" style="opacity:0.71;animation-duration:6.04s;animation-delay:-3.49s"/>
+    </g>
+
+    <!-- Far Snowfall -->
+    <g>
+      <g class="fall" style="animation-duration:19.60s;animation-delay:-10.58s"><g class="sway-sr" style="animation-duration:5.24s;animation-delay:-1.80s"><circle cx="532.7" cy="0" r="0.96" fill="#ffffff" opacity="0.39"/></g></g>
+      <g class="fall" style="animation-duration:13.74s;animation-delay:-6.90s"><g class="sway-sr" style="animation-duration:4.57s;animation-delay:-4.30s"><circle cx="765.7" cy="0" r="1.05" fill="#ffffff" opacity="0.51"/></g></g>
+      <g class="fall" style="animation-duration:17.91s;animation-delay:-13.13s"><g class="sway-sr" style="animation-duration:5.99s;animation-delay:-4.54s"><circle cx="141.5" cy="0" r="1.16" fill="#ffffff" opacity="0.36"/></g></g>
+      <g class="fall" style="animation-duration:14.50s;animation-delay:-12.22s"><g class="sway-s" style="animation-duration:3.10s;animation-delay:-1.45s"><circle cx="561.9" cy="0" r="1.26" fill="#ffffff" opacity="0.38"/></g></g>
+      <g class="fall" style="animation-duration:14.31s;animation-delay:-4.38s"><g class="sway-sr" style="animation-duration:4.47s;animation-delay:-2.46s"><circle cx="385.7" cy="0" r="0.91" fill="#ffffff" opacity="0.45"/></g></g>
+      <g class="fall" style="animation-duration:15.37s;animation-delay:-6.91s"><g class="sway-sr" style="animation-duration:3.31s;animation-delay:-0.51s"><circle cx="490.8" cy="0" r="1.00" fill="#dbeafe" opacity="0.55"/></g></g>
+      <g class="fall" style="animation-duration:17.07s;animation-delay:-8.05s"><g class="sway-s" style="animation-duration:3.90s;animation-delay:-2.04s"><circle cx="464.3" cy="0" r="1.21" fill="#ffffff" opacity="0.41"/></g></g>
+      <g class="fall" style="animation-duration:16.85s;animation-delay:-8.86s"><g class="sway-sr" style="animation-duration:5.00s;animation-delay:-2.58s"><circle cx="373.4" cy="0" r="1.27" fill="#ffffff" opacity="0.33"/></g></g>
+      <g class="fall" style="animation-duration:15.82s;animation-delay:-9.68s"><g class="sway-s" style="animation-duration:4.68s;animation-delay:-4.24s"><circle cx="347.9" cy="0" r="1.05" fill="#ffffff" opacity="0.36"/></g></g>
+      <g class="fall" style="animation-duration:16.25s;animation-delay:-5.71s"><g class="sway-s" style="animation-duration:3.73s;animation-delay:-2.41s"><circle cx="475.1" cy="0" r="1.16" fill="#ffffff" opacity="0.55"/></g></g>
+      <g class="fall" style="animation-duration:13.51s;animation-delay:-3.36s"><g class="sway-sr" style="animation-duration:3.54s;animation-delay:-3.38s"><circle cx="27.6" cy="0" r="1.31" fill="#ffffff" opacity="0.31"/></g></g>
+      <g class="fall" style="animation-duration:16.94s;animation-delay:-11.86s"><g class="sway-sr" style="animation-duration:4.01s;animation-delay:-2.03s"><circle cx="652.6" cy="0" r="1.42" fill="#ffffff" opacity="0.33"/></g></g>
+      <g class="fall" style="animation-duration:13.24s;animation-delay:-11.60s"><g class="sway-s" style="animation-duration:5.07s;animation-delay:-3.02s"><circle cx="53.5" cy="0" r="1.37" fill="#ffffff" opacity="0.34"/></g></g>
+      <g class="fall" style="animation-duration:13.05s;animation-delay:-8.03s"><g class="sway-s" style="animation-duration:4.89s;animation-delay:-0.00s"><circle cx="5.7" cy="0" r="1.44" fill="#ffffff" opacity="0.55"/></g></g>
+      <g class="fall" style="animation-duration:17.89s;animation-delay:-5.22s"><g class="sway-sr" style="animation-duration:4.72s;animation-delay:-0.54s"><circle cx="176.3" cy="0" r="1.03" fill="#ffffff" opacity="0.44"/></g></g>
+      <g class="fall" style="animation-duration:16.35s;animation-delay:-3.11s"><g class="sway-sr" style="animation-duration:5.70s;animation-delay:-1.22s"><circle cx="264.2" cy="0" r="1.15" fill="#ffffff" opacity="0.55"/></g></g>
+      <g class="fall" style="animation-duration:14.61s;animation-delay:-14.10s"><g class="sway-s" style="animation-duration:3.90s;animation-delay:-2.85s"><circle cx="677.2" cy="0" r="0.95" fill="#ffffff" opacity="0.43"/></g></g>
+      <g class="fall" style="animation-duration:17.04s;animation-delay:-11.13s"><g class="sway-s" style="animation-duration:5.28s;animation-delay:-4.33s"><circle cx="801.9" cy="0" r="1.02" fill="#ffffff" opacity="0.49"/></g></g>
+      <g class="fall" style="animation-duration:19.12s;animation-delay:-1.27s"><g class="sway-sr" style="animation-duration:3.24s;animation-delay:-1.44s"><circle cx="416.6" cy="0" r="1.21" fill="#ffffff" opacity="0.34"/></g></g>
+      <g class="fall" style="animation-duration:15.28s;animation-delay:-11.05s"><g class="sway-sr" style="animation-duration:4.77s;animation-delay:-2.11s"><circle cx="621.3" cy="0" r="1.14" fill="#ffffff" opacity="0.45"/></g></g>
+      <g class="fall" style="animation-duration:15.24s;animation-delay:-9.94s"><g class="sway-sr" style="animation-duration:4.53s;animation-delay:-3.93s"><circle cx="507.1" cy="0" r="1.37" fill="#ffffff" opacity="0.48"/></g></g>
+      <g class="fall" style="animation-duration:16.88s;animation-delay:-16.39s"><g class="sway-s" style="animation-duration:4.68s;animation-delay:-2.14s"><circle cx="629.2" cy="0" r="0.91" fill="#ffffff" opacity="0.54"/></g></g>
+      <g class="fall" style="animation-duration:19.31s;animation-delay:-15.20s"><g class="sway-sr" style="animation-duration:4.43s;animation-delay:-3.47s"><circle cx="277.3" cy="0" r="1.46" fill="#ffffff" opacity="0.38"/></g></g>
+      <g class="fall" style="animation-duration:18.33s;animation-delay:-0.84s"><g class="sway-s" style="animation-duration:5.74s;animation-delay:-3.67s"><circle cx="444.2" cy="0" r="0.93" fill="#ffffff" opacity="0.51"/></g></g>
+      <g class="fall" style="animation-duration:14.86s;animation-delay:-3.74s"><g class="sway-s" style="animation-duration:4.91s;animation-delay:-3.67s"><circle cx="713.1" cy="0" r="1.08" fill="#ffffff" opacity="0.42"/></g></g>
+      <g class="fall" style="animation-duration:13.12s;animation-delay:-0.53s"><g class="sway-sr" style="animation-duration:3.77s;animation-delay:-1.06s"><circle cx="290.5" cy="0" r="0.91" fill="#dbeafe" opacity="0.30"/></g></g>
+      <g class="fall" style="animation-duration:17.01s;animation-delay:-8.01s"><g class="sway-sr" style="animation-duration:4.50s;animation-delay:-2.51s"><circle cx="161.9" cy="0" r="1.32" fill="#ffffff" opacity="0.41"/></g></g>
+      <g class="fall" style="animation-duration:19.42s;animation-delay:-16.28s"><g class="sway-sr" style="animation-duration:5.47s;animation-delay:-0.02s"><circle cx="209.0" cy="0" r="1.12" fill="#ffffff" opacity="0.56"/></g></g>
+      <g class="fall" style="animation-duration:18.69s;animation-delay:-2.87s"><g class="sway-s" style="animation-duration:3.27s;animation-delay:-2.02s"><circle cx="405.5" cy="0" r="1.35" fill="#ffffff" opacity="0.31"/></g></g>
+      <g class="fall" style="animation-duration:19.49s;animation-delay:-10.80s"><g class="sway-sr" style="animation-duration:4.95s;animation-delay:-2.40s"><circle cx="328.3" cy="0" r="1.03" fill="#dbeafe" opacity="0.56"/></g></g>
+      <g class="fall" style="animation-duration:16.88s;animation-delay:-11.83s"><g class="sway-s" style="animation-duration:3.28s;animation-delay:-0.42s"><circle cx="743.7" cy="0" r="0.96" fill="#dbeafe" opacity="0.30"/></g></g>
+      <g class="fall" style="animation-duration:18.12s;animation-delay:-13.55s"><g class="sway-s" style="animation-duration:3.81s;animation-delay:-3.22s"><circle cx="838.2" cy="0" r="1.27" fill="#dbeafe" opacity="0.37"/></g></g>
+      <g class="fall" style="animation-duration:14.70s;animation-delay:-6.06s"><g class="sway-s" style="animation-duration:4.17s;animation-delay:-1.03s"><circle cx="589.9" cy="0" r="1.01" fill="#dbeafe" opacity="0.52"/></g></g>
+      <g class="fall" style="animation-duration:18.41s;animation-delay:-6.13s"><g class="sway-s" style="animation-duration:6.02s;animation-delay:-2.61s"><circle cx="816.2" cy="0" r="0.95" fill="#ffffff" opacity="0.41"/></g></g>
+      <g class="fall" style="animation-duration:17.49s;animation-delay:-4.13s"><g class="sway-sr" style="animation-duration:5.93s;animation-delay:-3.38s"><circle cx="778.7" cy="0" r="1.30" fill="#ffffff" opacity="0.35"/></g></g>
+      <g class="fall" style="animation-duration:16.99s;animation-delay:-2.82s"><g class="sway-sr" style="animation-duration:4.16s;animation-delay:-0.61s"><circle cx="104.7" cy="0" r="1.14" fill="#ffffff" opacity="0.35"/></g></g>
+      <g class="fall" style="animation-duration:15.58s;animation-delay:-12.44s"><g class="sway-s" style="animation-duration:5.09s;animation-delay:-4.41s"><circle cx="120.6" cy="0" r="1.09" fill="#ffffff" opacity="0.50"/></g></g>
+      <g class="fall" style="animation-duration:13.60s;animation-delay:-7.66s"><g class="sway-s" style="animation-duration:3.06s;animation-delay:-2.57s"><circle cx="687.4" cy="0" r="1.01" fill="#dbeafe" opacity="0.46"/></g></g>
+      <g class="fall" style="animation-duration:18.39s;animation-delay:-3.93s"><g class="sway-s" style="animation-duration:4.31s;animation-delay:-3.14s"><circle cx="83.2" cy="0" r="1.35" fill="#ffffff" opacity="0.48"/></g></g>
+      <g class="fall" style="animation-duration:17.45s;animation-delay:-1.14s"><g class="sway-sr" style="animation-duration:4.59s;animation-delay:-1.59s"><circle cx="191.4" cy="0" r="1.01" fill="#ffffff" opacity="0.51"/></g></g>
+      <g class="fall" style="animation-duration:19.10s;animation-delay:-3.72s"><g class="sway-s" style="animation-duration:3.57s;animation-delay:-2.88s"><circle cx="543.5" cy="0" r="1.38" fill="#ffffff" opacity="0.46"/></g></g>
+      <g class="fall" style="animation-duration:18.34s;animation-delay:-8.58s"><g class="sway-s" style="animation-duration:5.91s;animation-delay:-2.58s"><circle cx="318.0" cy="0" r="1.44" fill="#ffffff" opacity="0.42"/></g></g>
+      <g class="fall" style="animation-duration:14.24s;animation-delay:-9.27s"><g class="sway-sr" style="animation-duration:5.07s;animation-delay:-2.54s"><circle cx="225.1" cy="0" r="1.18" fill="#ffffff" opacity="0.47"/></g></g>
+      <g class="fall" style="animation-duration:15.32s;animation-delay:-1.87s"><g class="sway-sr" style="animation-duration:3.92s;animation-delay:-2.09s"><circle cx="722.1" cy="0" r="1.04" fill="#ffffff" opacity="0.46"/></g></g>
+      <g class="fall" style="animation-duration:14.46s;animation-delay:-14.16s"><g class="sway-s" style="animation-duration:5.87s;animation-delay:-1.15s"><circle cx="247.5" cy="0" r="0.96" fill="#dbeafe" opacity="0.36"/></g></g>
+      <g class="fall" style="animation-duration:19.16s;animation-delay:-0.44s"><g class="sway-s" style="animation-duration:4.48s;animation-delay:-0.13s"><circle cx="595.9" cy="0" r="1.25" fill="#ffffff" opacity="0.33"/></g></g>
+      <g class="fall" style="animation-duration:19.27s;animation-delay:-15.88s"><g class="sway-sr" style="animation-duration:5.70s;animation-delay:-3.53s"><circle cx="67.9" cy="0" r="0.98" fill="#ffffff" opacity="0.35"/></g></g>
+      <g class="fall" style="animation-duration:13.71s;animation-delay:-11.01s"><g class="sway-sr" style="animation-duration:4.74s;animation-delay:-1.07s"><circle cx="843.1" cy="0" r="1.39" fill="#ffffff" opacity="0.35"/></g></g>
+    </g>
+
+    <!-- Far Mountain Silhouette -->
+    <path d="M 0 250 Q 130 218 260 242 T 535 234 T 760 225 T 880 242 L 880 300 L 0 300 Z" fill="#101b30"/>
+    <g>
+      <path d="M 115.0 209.4 L 107.1 223.8 L 122.9 223.8 Z M 115.0 219.5 L 104.2 233.9 L 125.8 233.9 Z M 115.0 228.9 L 101.3 244.0 L 128.7 244.0 Z M 113.3 244.0 L 116.7 244.0 L 116.7 248.3 L 113.3 248.3 Z" fill="#0c1527" opacity="0.78"/>
+      <path d="M 142.0 220.1 L 135.8 231.3 L 148.2 231.3 Z M 142.0 228.0 L 133.6 239.2 L 150.4 239.2 Z M 142.0 235.2 L 131.4 247.0 L 152.6 247.0 Z M 140.7 247.0 L 143.3 247.0 L 143.3 250.4 L 140.7 250.4 Z" fill="#0c1527" opacity="0.72"/>
+      <path d="M 740.0 212.4 L 732.5 226.0 L 747.5 226.0 Z M 740.0 221.9 L 729.8 235.5 L 750.2 235.5 Z M 740.0 230.7 L 727.1 245.0 L 752.9 245.0 Z M 738.4 245.0 L 741.6 245.0 L 741.6 249.1 L 738.4 249.1 Z" fill="#0c1527" opacity="0.78"/>
+      <path d="M 766.0 216.1 L 760.1 226.9 L 771.9 226.9 Z M 766.0 223.6 L 757.9 234.4 L 774.1 234.4 Z M 766.0 230.7 L 755.7 242.0 L 776.3 242.0 Z M 764.7 242.0 L 767.3 242.0 L 767.3 245.2 L 764.7 245.2 Z" fill="#0c1527" opacity="0.72"/>
+    </g>
+
+    <!-- Mid Hills & Trees -->
+    <path d="M 0 260 Q 190 236 390 264 T 770 252 Q 830 247 880 256 L 880 300 L 0 300 Z" fill="#172642"/>
+    <g>
+      <path d="M 54.0 217.6 L 42.5 238.6 L 65.5 238.6 Z M 54.0 232.3 L 38.2 253.3 L 69.8 253.3 Z M 54.0 245.9 L 34.0 268.0 L 74.0 268.0 Z M 51.5 268.0 L 56.5 268.0 L 56.5 274.3 L 51.5 274.3 Z" fill="#121f37" opacity="0.94"/>
+      <path d="M 86.0 230.6 L 77.0 247.0 L 95.0 247.0 Z M 86.0 242.1 L 73.7 258.5 L 98.3 258.5 Z M 86.0 252.8 L 70.4 270.0 L 101.6 270.0 Z M 84.0 270.0 L 88.0 270.0 L 88.0 274.9 L 84.0 274.9 Z" fill="#121f37" opacity="0.90"/>
+      <path d="M 178.0 244.2 L 171.2 256.6 L 184.8 256.6 Z M 178.0 252.9 L 168.7 265.3 L 187.3 265.3 Z M 178.0 261.0 L 166.2 274.0 L 189.8 274.0 Z M 176.5 274.0 L 179.5 274.0 L 179.5 277.7 L 176.5 277.7 Z" fill="#121f37" opacity="0.84"/>
+      <path d="M 708.0 243.3 L 701.0 256.1 L 715.0 256.1 Z M 708.0 252.2 L 698.4 265.0 L 717.6 265.0 Z M 708.0 260.6 L 695.8 274.0 L 720.2 274.0 Z M 706.5 274.0 L 709.5 274.0 L 709.5 277.8 L 706.5 277.8 Z" fill="#121f37" opacity="0.84"/>
+      <path d="M 798.0 225.8 L 788.3 243.4 L 807.7 243.4 Z M 798.0 238.1 L 784.8 255.7 L 811.2 255.7 Z M 798.0 249.5 L 781.3 268.0 L 814.7 268.0 Z M 795.9 268.0 L 800.1 268.0 L 800.1 273.3 L 795.9 273.3 Z" fill="#121f37" opacity="0.92"/>
+      <path d="M 834.0 213.2 L 821.9 235.2 L 846.1 235.2 Z M 834.0 228.6 L 817.5 250.6 L 850.5 250.6 Z M 834.0 242.9 L 813.1 266.0 L 854.9 266.0 Z M 831.4 266.0 L 836.6 266.0 L 836.6 272.6 L 831.4 272.6 Z" fill="#121f37" opacity="0.95"/>
+    </g>
+
+    <!-- Mid Snowfall -->
+    <g>
+      <g class="fall" style="animation-duration:10.06s;animation-delay:-2.11s"><g class="sway-m" style="animation-duration:5.02s;animation-delay:-2.61s"><g transform="translate(252.8, 0)"><g class="spin" style="animation-duration:7.26s;animation-delay:-2.57s"><use href="#crystal" transform="scale(0.77)" style="color:#ffffff" opacity="0.71"/></g></g></g></g>
+      <g class="fall" style="animation-duration:10.30s;animation-delay:-9.54s"><g class="sway-m" style="animation-duration:6.06s;animation-delay:-4.30s"><g transform="translate(353.7, 0)"><g class="spin" style="animation-duration:11.21s;animation-delay:-2.44s"><use href="#crystal" transform="scale(1.02)" style="color:#ffffff" opacity="0.81"/></g></g></g></g>
+      <g class="fall" style="animation-duration:8.55s;animation-delay:-8.16s"><g class="sway-m" style="animation-duration:4.77s;animation-delay:-1.98s"><g transform="translate(188.2, 0)"><g class="spin" style="animation-duration:12.62s;animation-delay:-7.40s"><use href="#crystal" transform="scale(0.77)" style="color:#dbeafe" opacity="0.63"/></g></g></g></g>
+      <g class="fall" style="animation-duration:11.79s;animation-delay:-11.79s"><g class="sway-mr" style="animation-duration:3.72s;animation-delay:-0.33s"><g transform="translate(597.8, 0)"><g class="spin" style="animation-duration:12.65s;animation-delay:-12.37s"><use href="#crystal" transform="scale(1.05)" style="color:#ffffff" opacity="0.76"/></g></g></g></g>
+      <g class="fall" style="animation-duration:12.40s;animation-delay:-5.38s"><g class="sway-m" style="animation-duration:5.92s;animation-delay:-1.28s"><g transform="translate(285.7, 0)"><g class="spin" style="animation-duration:9.86s;animation-delay:-4.50s"><use href="#crystal" transform="scale(0.95)" style="color:#ffffff" opacity="0.75"/></g></g></g></g>
+      <g class="fall" style="animation-duration:12.78s;animation-delay:-0.48s"><g class="sway-mr" style="animation-duration:4.61s;animation-delay:-1.59s"><g transform="translate(100.2, 0)"><g class="spin" style="animation-duration:12.96s;animation-delay:-5.72s"><use href="#crystal" transform="scale(1.10)" style="color:#ffffff" opacity="0.76"/></g></g></g></g>
+      <g class="fall" style="animation-duration:11.98s;animation-delay:-10.06s"><g class="sway-m" style="animation-duration:4.06s;animation-delay:-3.19s"><circle cx="20.1" cy="0" r="2.13" fill="#ffffff" opacity="0.70"/></g></g>
+      <g class="fall" style="animation-duration:11.10s;animation-delay:-6.68s"><g class="sway-m" style="animation-duration:4.72s;animation-delay:-3.34s"><circle cx="838.0" cy="0" r="2.05" fill="#ffffff" opacity="0.80"/></g></g>
+      <g class="fall" style="animation-duration:10.03s;animation-delay:-2.21s"><g class="sway-mr" style="animation-duration:3.42s;animation-delay:-3.17s"><circle cx="565.8" cy="0" r="2.02" fill="#ffffff" opacity="0.64"/></g></g>
+      <g class="fall" style="animation-duration:12.18s;animation-delay:-1.84s"><g class="sway-mr" style="animation-duration:4.37s;animation-delay:-0.78s"><circle cx="710.0" cy="0" r="2.12" fill="#ffffff" opacity="0.84"/></g></g>
+      <g class="fall" style="animation-duration:11.50s;animation-delay:-3.46s"><g class="sway-m" style="animation-duration:5.28s;animation-delay:-1.04s"><circle cx="31.8" cy="0" r="2.13" fill="#ffffff" opacity="0.75"/></g></g>
+      <g class="fall" style="animation-duration:11.51s;animation-delay:-9.04s"><g class="sway-mr" style="animation-duration:3.68s;animation-delay:-0.60s"><circle cx="691.5" cy="0" r="2.30" fill="#ffffff" opacity="0.79"/></g></g>
+      <g class="fall" style="animation-duration:11.43s;animation-delay:-2.06s"><g class="sway-m" style="animation-duration:4.98s;animation-delay:-2.65s"><circle cx="327.3" cy="0" r="2.30" fill="#ffffff" opacity="0.71"/></g></g>
+      <g class="fall" style="animation-duration:10.21s;animation-delay:-9.57s"><g class="sway-mr" style="animation-duration:4.60s;animation-delay:-3.75s"><circle cx="811.1" cy="0" r="2.08" fill="#dbeafe" opacity="0.63"/></g></g>
+      <g class="fall" style="animation-duration:10.57s;animation-delay:-8.15s"><g class="sway-mr" style="animation-duration:5.53s;animation-delay:-4.57s"><circle cx="269.4" cy="0" r="2.03" fill="#dbeafe" opacity="0.71"/></g></g>
+      <g class="fall" style="animation-duration:11.56s;animation-delay:-1.33s"><g class="sway-m" style="animation-duration:3.92s;animation-delay:-0.98s"><circle cx="832.6" cy="0" r="1.88" fill="#dbeafe" opacity="0.62"/></g></g>
+      <g class="fall" style="animation-duration:12.69s;animation-delay:-11.29s"><g class="sway-mr" style="animation-duration:5.15s;animation-delay:-4.15s"><circle cx="156.8" cy="0" r="2.33" fill="#ffffff" opacity="0.76"/></g></g>
+      <g class="fall" style="animation-duration:9.52s;animation-delay:-3.27s"><g class="sway-m" style="animation-duration:4.52s;animation-delay:-3.11s"><circle cx="652.5" cy="0" r="2.14" fill="#dbeafe" opacity="0.60"/></g></g>
+      <g class="fall" style="animation-duration:9.45s;animation-delay:-3.90s"><g class="sway-m" style="animation-duration:5.96s;animation-delay:-4.50s"><circle cx="213.6" cy="0" r="2.35" fill="#ffffff" opacity="0.64"/></g></g>
+      <g class="fall" style="animation-duration:12.32s;animation-delay:-1.62s"><g class="sway-m" style="animation-duration:6.20s;animation-delay:-0.69s"><circle cx="117.3" cy="0" r="1.90" fill="#dbeafe" opacity="0.68"/></g></g>
+      <g class="fall" style="animation-duration:9.83s;animation-delay:-4.57s"><g class="sway-mr" style="animation-duration:3.79s;animation-delay:-2.33s"><circle cx="142.0" cy="0" r="2.48" fill="#dbeafe" opacity="0.84"/></g></g>
+      <g class="fall" style="animation-duration:12.54s;animation-delay:-8.86s"><g class="sway-mr" style="animation-duration:4.66s;animation-delay:-4.62s"><circle cx="444.3" cy="0" r="2.40" fill="#ffffff" opacity="0.75"/></g></g>
+      <g class="fall" style="animation-duration:12.45s;animation-delay:-9.67s"><g class="sway-mr" style="animation-duration:4.34s;animation-delay:-0.25s"><circle cx="223.8" cy="0" r="1.81" fill="#ffffff" opacity="0.80"/></g></g>
+      <g class="fall" style="animation-duration:9.40s;animation-delay:-0.07s"><g class="sway-m" style="animation-duration:5.66s;animation-delay:-1.59s"><circle cx="398.0" cy="0" r="1.76" fill="#ffffff" opacity="0.73"/></g></g>
+      <g class="fall" style="animation-duration:9.28s;animation-delay:-5.32s"><g class="sway-m" style="animation-duration:5.53s;animation-delay:-3.62s"><circle cx="786.7" cy="0" r="2.35" fill="#ffffff" opacity="0.79"/></g></g>
+      <g class="fall" style="animation-duration:12.17s;animation-delay:-4.76s"><g class="sway-mr" style="animation-duration:3.25s;animation-delay:-2.46s"><circle cx="303.6" cy="0" r="2.23" fill="#ffffff" opacity="0.69"/></g></g>
+      <g class="fall" style="animation-duration:8.74s;animation-delay:-3.14s"><g class="sway-m" style="animation-duration:4.05s;animation-delay:-2.35s"><circle cx="733.7" cy="0" r="2.35" fill="#ffffff" opacity="0.75"/></g></g>
+      <g class="fall" style="animation-duration:12.82s;animation-delay:-9.83s"><g class="sway-mr" style="animation-duration:4.15s;animation-delay:-2.95s"><circle cx="631.8" cy="0" r="1.70" fill="#ffffff" opacity="0.61"/></g></g>
+      <g class="fall" style="animation-duration:11.42s;animation-delay:-4.23s"><g class="sway-m" style="animation-duration:5.80s;animation-delay:-4.61s"><circle cx="605.3" cy="0" r="2.23" fill="#ffffff" opacity="0.77"/></g></g>
+      <g class="fall" style="animation-duration:9.10s;animation-delay:-3.43s"><g class="sway-mr" style="animation-duration:4.98s;animation-delay:-2.92s"><circle cx="683.1" cy="0" r="1.82" fill="#ffffff" opacity="0.69"/></g></g>
+      <g class="fall" style="animation-duration:12.19s;animation-delay:-9.97s"><g class="sway-mr" style="animation-duration:5.57s;animation-delay:-2.51s"><circle cx="455.7" cy="0" r="2.44" fill="#dbeafe" opacity="0.65"/></g></g>
+      <g class="fall" style="animation-duration:8.99s;animation-delay:-8.75s"><g class="sway-m" style="animation-duration:4.82s;animation-delay:-3.54s"><circle cx="477.4" cy="0" r="2.04" fill="#ffffff" opacity="0.58"/></g></g>
+      <g class="fall" style="animation-duration:9.11s;animation-delay:-6.81s"><g class="sway-m" style="animation-duration:5.71s;animation-delay:-3.58s"><circle cx="512.3" cy="0" r="2.31" fill="#dbeafe" opacity="0.60"/></g></g>
+      <g class="fall" style="animation-duration:9.50s;animation-delay:-8.68s"><g class="sway-mr" style="animation-duration:3.71s;animation-delay:-1.57s"><circle cx="372.7" cy="0" r="2.06" fill="#dbeafe" opacity="0.77"/></g></g>
+      <g class="fall" style="animation-duration:10.71s;animation-delay:-1.72s"><g class="sway-m" style="animation-duration:3.07s;animation-delay:-0.74s"><circle cx="766.3" cy="0" r="2.17" fill="#dbeafe" opacity="0.61"/></g></g>
+      <g class="fall" style="animation-duration:8.82s;animation-delay:-8.75s"><g class="sway-m" style="animation-duration:5.81s;animation-delay:-2.48s"><circle cx="55.9" cy="0" r="1.78" fill="#dbeafe" opacity="0.66"/></g></g>
+      <g class="fall" style="animation-duration:12.81s;animation-delay:-0.28s"><g class="sway-m" style="animation-duration:3.36s;animation-delay:-1.05s"><circle cx="519.8" cy="0" r="2.17" fill="#ffffff" opacity="0.84"/></g></g>
+      <g class="fall" style="animation-duration:11.26s;animation-delay:-4.66s"><g class="sway-mr" style="animation-duration:5.04s;animation-delay:-0.12s"><circle cx="424.8" cy="0" r="2.19" fill="#dbeafe" opacity="0.81"/></g></g>
+      <g class="fall" style="animation-duration:12.22s;animation-delay:-4.05s"><g class="sway-mr" style="animation-duration:5.96s;animation-delay:-5.05s"><circle cx="68.0" cy="0" r="2.48" fill="#ffffff" opacity="0.70"/></g></g>
+      <g class="fall" style="animation-duration:8.57s;animation-delay:-5.24s"><g class="sway-mr" style="animation-duration:3.52s;animation-delay:-0.12s"><circle cx="541.8" cy="0" r="2.29" fill="#ffffff" opacity="0.68"/></g></g>
+    </g>
+
+    <!-- Foreground Snowdrifts (tucking tree bases cleanly into the snow) -->
+    <path d="M 0 274 Q 160 260 340 276 T 690 270 Q 795 264 880 274 L 880 300 L 0 300 Z" fill="url(#snow-ground)"/>
+    <path d="M 0 274 Q 160 260 340 276 T 690 270 Q 795 264 880 274" fill="none" stroke="#8bb6e8" stroke-width="1.2" stroke-opacity="0.28"/>
+    <g>
+      <path d="M 20.0 230.5 L 6.4 255.3 L 33.6 255.3 Z M 20.0 247.8 L 1.4 272.6 L 38.6 272.6 Z M 20.0 264.0 L -3.6 290.0 L 43.6 290.0 Z M 17.0 290.0 L 23.0 290.0 L 23.0 297.4 L 17.0 297.4 Z" fill="#14223b" opacity="0.98"/>
+      <path d="M 862.0 231.4 L 849.0 255.0 L 875.0 255.0 Z M 862.0 247.9 L 844.3 271.5 L 879.7 271.5 Z M 862.0 263.2 L 839.6 288.0 L 884.4 288.0 Z M 859.2 288.0 L 864.8 288.0 L 864.8 295.1 L 859.2 295.1 Z" fill="#14223b" opacity="0.98"/>
+    </g>
+    <path d="M 0 286 Q 220 275 470 288 T 880 282 L 880 300 L 0 300 Z" fill="url(#snow-ground)"/>
+    <path d="M 0 286 Q 220 275 470 288 T 880 282" fill="none" stroke="#8bb6e8" stroke-width="1" stroke-opacity="0.28"/>
+
+    <!-- Foreground Snowfall -->
+    <g>
+      <g class="fall" style="animation-duration:6.06s;animation-delay:-5.88s"><g class="sway-lr" style="animation-duration:4.21s;animation-delay:-4.15s"><g transform="translate(754.4, 0)"><g class="spin" style="animation-duration:11.31s;animation-delay:-6.41s"><use href="#crystal" transform="scale(1.10)" style="color:#ffffff" opacity="0.87"/></g></g></g></g>
+      <g class="fall" style="animation-duration:5.79s;animation-delay:-0.12s"><g class="sway-lr" style="animation-duration:5.25s;animation-delay:-1.17s"><g transform="translate(499.5, 0)"><g class="spin" style="animation-duration:9.11s;animation-delay:-4.77s"><use href="#crystal" transform="scale(1.00)" style="color:#dbeafe" opacity="0.77"/></g></g></g></g>
+      <g class="fall" style="animation-duration:5.87s;animation-delay:-1.81s"><g class="sway-l" style="animation-duration:4.34s;animation-delay:-1.48s"><g transform="translate(13.7, 0)"><g class="spin" style="animation-duration:11.64s;animation-delay:-2.42s"><use href="#crystal" transform="scale(0.94)" style="color:#ffffff" opacity="0.93"/></g></g></g></g>
+      <g class="fall" style="animation-duration:7.22s;animation-delay:-1.81s"><g class="sway-l" style="animation-duration:4.05s;animation-delay:-1.37s"><g transform="translate(351.8, 0)"><g class="spin" style="animation-duration:9.41s;animation-delay:-1.68s"><use href="#crystal" transform="scale(0.88)" style="color:#ffffff" opacity="0.92"/></g></g></g></g>
+      <g class="fall" style="animation-duration:5.72s;animation-delay:-5.32s"><g class="sway-l" style="animation-duration:3.25s;animation-delay:-2.17s"><circle cx="247.6" cy="0" r="3.04" fill="#ffffff" opacity="0.88" filter="url(#soft-blur)"/></g></g>
+      <g class="fall" style="animation-duration:6.95s;animation-delay:-4.46s"><g class="sway-lr" style="animation-duration:5.93s;animation-delay:-5.58s"><circle cx="141.9" cy="0" r="3.22" fill="#ffffff" opacity="0.89"/></g></g>
+      <g class="fall" style="animation-duration:5.89s;animation-delay:-5.63s"><g class="sway-lr" style="animation-duration:5.33s;animation-delay:-4.51s"><circle cx="717.5" cy="0" r="3.56" fill="#dbeafe" opacity="0.79"/></g></g>
+      <g class="fall" style="animation-duration:5.62s;animation-delay:-0.09s"><g class="sway-l" style="animation-duration:5.87s;animation-delay:-1.00s"><circle cx="39.8" cy="0" r="3.77" fill="#ffffff" opacity="0.93" filter="url(#soft-blur)"/></g></g>
+      <g class="fall" style="animation-duration:6.28s;animation-delay:-1.91s"><g class="sway-lr" style="animation-duration:3.05s;animation-delay:-2.00s"><circle cx="409.8" cy="0" r="2.71" fill="#ffffff" opacity="0.94"/></g></g>
+      <g class="fall" style="animation-duration:8.27s;animation-delay:-0.13s"><g class="sway-l" style="animation-duration:3.98s;animation-delay:-3.44s"><circle cx="836.5" cy="0" r="3.95" fill="#ffffff" opacity="0.90" filter="url(#soft-blur)"/></g></g>
+      <g class="fall" style="animation-duration:7.20s;animation-delay:-3.93s"><g class="sway-l" style="animation-duration:4.71s;animation-delay:-1.27s"><circle cx="640.1" cy="0" r="3.01" fill="#ffffff" opacity="0.75" filter="url(#soft-blur)"/></g></g>
+      <g class="fall" style="animation-duration:7.43s;animation-delay:-0.85s"><g class="sway-l" style="animation-duration:3.69s;animation-delay:-0.20s"><circle cx="282.9" cy="0" r="3.10" fill="#ffffff" opacity="0.77" filter="url(#soft-blur)"/></g></g>
+      <g class="fall" style="animation-duration:6.49s;animation-delay:-5.71s"><g class="sway-lr" style="animation-duration:3.16s;animation-delay:-1.64s"><circle cx="695.3" cy="0" r="2.71" fill="#dbeafe" opacity="0.94" filter="url(#soft-blur)"/></g></g>
+      <g class="fall" style="animation-duration:6.92s;animation-delay:-6.55s"><g class="sway-l" style="animation-duration:4.60s;animation-delay:-0.68s"><circle cx="584.6" cy="0" r="3.38" fill="#ffffff" opacity="0.88" filter="url(#soft-blur)"/></g></g>
+      <g class="fall" style="animation-duration:6.05s;animation-delay:-1.17s"><g class="sway-l" style="animation-duration:3.65s;animation-delay:-0.24s"><circle cx="123.3" cy="0" r="3.76" fill="#dbeafe" opacity="0.78"/></g></g>
+      <g class="fall" style="animation-duration:7.81s;animation-delay:-4.07s"><g class="sway-lr" style="animation-duration:5.91s;animation-delay:-3.61s"><circle cx="530.1" cy="0" r="3.88" fill="#ffffff" opacity="0.84"/></g></g>
+      <g class="fall" style="animation-duration:6.44s;animation-delay:-5.71s"><g class="sway-lr" style="animation-duration:4.56s;animation-delay:-4.03s"><circle cx="446.6" cy="0" r="2.98" fill="#ffffff" opacity="0.77" filter="url(#soft-blur)"/></g></g>
+      <g class="fall" style="animation-duration:6.06s;animation-delay:-2.68s"><g class="sway-l" style="animation-duration:4.11s;animation-delay:-0.12s"><circle cx="189.8" cy="0" r="2.84" fill="#ffffff" opacity="0.77" filter="url(#soft-blur)"/></g></g>
+    </g>
+  </g>
+
+  <!-- Subtle Card Border -->
+  <rect x="0.5" y="0.5" width="879" height="299" rx="13.5" ry="13.5" fill="none" stroke="#293b59" stroke-opacity="0.7"/>
+</svg>
